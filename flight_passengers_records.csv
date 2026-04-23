@@ -1,0 +1,11 @@
+PassengerID,Name,Email,Phone,PassportNo,DepartureCity,Destination,FlightCode,TicketClass,PaymentStatus,BookingStatus
+P001,Ayesha Rahman,ayesha.rahman@email.com,+61 412 111 001,E1234501,Sydney,"Dhaka, Bangladesh",BG101,Economy,Paid,Confirmed
+P002,Liam Chen,liam.chen@email.com,+61 412 111 002,E1234502,Sydney,"Delhi, India",IN205,Business,Paid,Confirmed
+P003,Noah Hasan,noah.hasan@email.com,+61 412 111 003,E1234503,Sydney,"Auckland, New Zealand",NZ309,Economy,Pending,Confirmed
+P004,Sara Islam,sara.islam@email.com,+61 412 111 004,E1234504,Sydney,Singapore,SG410,Economy,Paid,Confirmed
+P005,Ethan Wang,ethan.wang@email.com,+61 412 111 005,E1234505,Sydney,"Beijing, China",CN512,Business,Paid,Confirmed
+P006,Mia Akter,mia.akter@email.com,+61 412 111 006,E1234506,Sydney,"Kuala Lumpur, Malaysia",MY618,Economy,Pending,Waiting
+P007,Oliver Khan,oliver.khan@email.com,+61 412 111 007,E1234507,Sydney,"Dubai, UAE",AE721,First,Paid,Confirmed
+P008,Emily Das,emily.das@email.com,+61 412 111 008,E1234508,Sydney,"Chittagong, Bangladesh",BG133,Economy,Paid,Confirmed
+P009,Zara Patel,zara.patel@email.com,+61 412 111 009,E1234509,Sydney,"Mumbai, India",IN244,Business,Pending,Confirmed
+P010,Lucas Tan,lucas.tan@email.com,+61 412 111 010,E1234510,Sydney,"Shanghai, China",CN588,Economy,Paid,Confirmed
